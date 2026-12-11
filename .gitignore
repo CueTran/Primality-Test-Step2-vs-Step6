@@ -1,0 +1,19 @@
+# Cac file bien dich va file doi tuong 
+build/
+*.exe
+*.out
+*.o
+*.obj
+
+# Bo nho dem Python va moi truong ao
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Cau hinh trinh soan thao (IDE) va file rac cua he dieu hanh
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.pywin/
